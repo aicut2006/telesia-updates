@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docs: how to use Telesia</title>
+<meta name="description" content="How to install Telesia, add your AI key, pick a mode and use its phone features.">
+<meta name="theme-color" content="#C4E6FC">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32">
+<link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/logo.svg" alt="" width="38" height="38"><span class="wordmark">Telesia</span></a>
+    <nav aria-label="Main">
+      <a href="/docs/" aria-current="page">Docs</a>
+      <a href="/privacy/" class="hide-s">Privacy</a>
+      <a class="btn small" href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.165.apk">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap">
+    <nav class="toc" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#key">Add your AI key</a></li>
+        <li><a href="#chat">Chatting</a></li>
+        <li><a href="#modes">Modes</a></li>
+        <li><a href="#files">Files and Undo</a></li>
+        <li><a href="#memory">Memory and personality</a></li>
+        <li><a href="#apps">Apps and tool servers</a></li>
+        <li><a href="#phone">Phone features</a></li>
+        <li><a href="#spending">Spending</a></li>
+        <li><a href="#updates">Updates</a></li>
+        <li><a href="#help">If something goes wrong</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <h1>How to use Telesia</h1>
+      <p class="intro">Everything you need to get from the download to your first finished job. Names in boxes, like <span class="ui">Settings</span>, are what you tap in the app.</p>
+
+      <section id="install">
+        <h2>Install</h2>
+        <ol>
+          <li>On your phone, tap <a href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.165.apk">Download for Android</a> and let the file finish.</li>
+          <li>Open the file from the notification or your Files app.</li>
+          <li>If Android asks, allow installs from that app, then tap <span class="ui">Install</span>.</li>
+        </ol>
+        <p>Telesia needs Android 7 or newer on a 64-bit phone. It isn't on the Play Store yet, which is why Android asks about the install.</p>
+      </section>
+
+      <section id="key">
+        <h2>Add your AI key</h2>
+        <p>Telesia doesn't come with an AI model. You connect your own, so you choose the model and pay the provider directly.</p>
+        <ol>
+          <li>Open <span class="ui">Settings</span>, then <span class="ui">Models</span>.</li>
+          <li>Pick a provider and paste your key.</li>
+          <li>Choose which model your chats use.</li>
+        </ol>
+        <h3>Where to get a key</h3>
+        <ul>
+          <li><strong>OpenRouter</strong> gives you one key for many models, including Claude and Gemini models. Make one at openrouter.ai/keys.</li>
+          <li><strong>OpenAI</strong> keys come from platform.openai.com.</li>
+          <li><strong>DeepSeek, Groq, Mistral, xAI, Together AI, Fireworks, Cerebras, NVIDIA, Moonshot and Z.ai</strong> each have a keys page in their own dashboard.</li>
+          <li><strong>Your own server.</strong> Any server that speaks the OpenAI API works, including one on your home network.</li>
+        </ul>
+        <p class="note">Keys from Anthropic and Google can't run chats directly yet. To use Claude or Gemini models, go through OpenRouter.</p>
+      </section>
+
+      <section id="chat">
+        <h2>Chatting</h2>
+        <p>Type in the box, or tap the microphone to speak. The <span class="ui">+</span> button adds photos, files or a picture from the camera. The model name under the chat title lets you switch models for that chat.</p>
+        <p>While Telesia works, a line at the bottom says what it's doing right now, with a symbol for the kind of step. If you'd like to see every step in the chat, turn on <span class="ui">Show tool calls</span> under <span class="ui">Settings</span>, <span class="ui">General</span>.</p>
+        <p>You can send a message while it's working. It reads it and changes course without starting over.</p>
+      </section>
+
+      <section id="modes">
+        <h2>Modes</h2>
+        <p>The line just above the message box shows the mode. Tap it to change the mode, how hard the model thinks, and phone control for that chat.</p>
+        <ul>
+          <li><strong>Ask before changes.</strong> Telesia asks before it changes a file, runs a command that changes something, or acts in your apps. Looking around never asks.</li>
+          <li><strong>Accept file edits.</strong> File edits go ahead. Commands, downloads and app actions still ask.</li>
+          <li><strong>Plan first.</strong> Telesia only looks around, then shows a plan. Nothing changes until you approve it.</li>
+          <li><strong>Autopilot.</strong> Telesia works without stopping to ask. It still asks before anything risky: deleting whole folders, removing apps or spending money.</li>
+        </ul>
+      </section>
+
+      <section id="files">
+        <h2>Files and Undo</h2>
+        <p>Telesia has its own workspace folder on the phone. It reads, writes and edits files there, runs shell commands and Python, and can build small web pages and check them for errors. Open <span class="ui">Files</span> or <span class="ui">Coding workspace</span> from the home screen to look around yourself.</p>
+        <p>When a reply changed files, a <span class="ui">Changed files</span> card lists each one with the lines added and removed, plus the steps, time and rough cost. <span class="ui">Undo</span> puts every file back as it was before that reply. Undo still works after you close the app, for the last 20 replies in a chat.</p>
+        <p>To go back further, hold one of your own messages and tap <span class="ui">Rewind to here</span>.</p>
+      </section>
+
+      <section id="memory">
+        <h2>Memory and personality</h2>
+        <p>Telesia keeps short notes about you so it doesn't have to ask twice. See, edit or delete them in <span class="ui">Settings</span>, <span class="ui">Memory</span>. <span class="ui">Forget everything</span> clears them all.</p>
+        <p>In <span class="ui">Personality</span> you can tell it about yourself, how you like replies, and house rules it should always follow.</p>
+        <p><span class="ui">Skills</span> are saved know-how for particular jobs. Telesia can find and add new ones, and you can look through what it has.</p>
+      </section>
+
+      <section id="apps">
+        <h2>Apps and tool servers</h2>
+        <p>Open <span class="ui">Settings</span>, then <span class="ui">Apps</span> to connect outside services.</p>
+        <ul>
+          <li><strong>Apps</strong> lists ready-made connections you can turn on.</li>
+          <li><strong>Tool servers</strong> take the link of an MCP server, which adds that server's tools to Telesia.</li>
+          <li><strong>Any API</strong> needs just a base link and a key, and Telesia learns to use it.</li>
+          <li><strong>Website logins</strong> are logins Telesia uses for you on websites. They stay on your phone.</li>
+        </ul>
+      </section>
+
+      <section id="phone">
+        <h2>Phone features</h2>
+        <p>These live under <span class="ui">Settings</span>, <span class="ui">Phone</span> and <span class="ui">Agent</span>. Each one asks for the Android permission it needs the first time you use it.</p>
+        <h3>Phone assistant</h3>
+        <p>Set Telesia as your phone's assistant, then long press Home or power to bring it up over any app. It can look at what's on the screen when you ask about it.</p>
+        <h3>Voice</h3>
+        <p>Turn on <span class="ui">Hello Telesia</span> to wake it by voice. The first time, it downloads a voice pack of about 40 MB. After that the listening runs on the phone. Live voice calls use your own Gemini key.</p>
+        <h3>Routines and triggers</h3>
+        <p>In <span class="ui">Routines</span>, a routine runs on a schedule, like "every morning at 8, tell me the weather and my day". A trigger runs when a notification you pick arrives, like a message from one person. Triggers need notification access.</p>
+        <h3>Phone control</h3>
+        <p>Phone control lets Telesia change settings on this phone. You pair it once through Android's Wireless debugging. Changes it makes are listed under <span class="ui">Undo phone changes</span>, where you can put them back.</p>
+      </section>
+
+      <section id="spending">
+        <h2>Spending</h2>
+        <p><span class="ui">Settings</span>, <span class="ui">Spending</span> shows roughly what this month cost on your keys, by model. Set a monthly limit and Telesia stops starting new work once it's reached. The numbers are estimates; your provider's bill is the real one.</p>
+      </section>
+
+      <section id="updates">
+        <h2>Updates</h2>
+        <p>Telesia checks for new versions on its own and offers them in a small window. Tap it to download and install over your current version. Your chats and settings stay.</p>
+      </section>
+
+      <section id="help">
+        <h2>If something goes wrong</h2>
+        <h3>Android won't install the file</h3>
+        <p>Open Android's settings, search for "Install unknown apps", pick the browser or Files app you used, and allow it.</p>
+        <h3>The model doesn't answer</h3>
+        <p>Check the key in <span class="ui">Settings</span>, <span class="ui">Models</span>, and that your provider account has credit.</p>
+        <h3>Long jobs stop in the background</h3>
+        <p>When Telesia first runs a job, it asks Android to let it keep working with the screen off. Allow that. Some phone brands still close apps in the background; their battery settings usually have an option to leave an app alone.</p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/logo.svg" alt="" width="38" height="38"><span class="wordmark">Telesia</span></a>
+    <nav aria-label="Footer">
+      <a href="/docs/">Docs</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.165.apk">Download</a>
+    </nav>
+    <small>© 2026 Telesia</small>
+  </div>
+</footer>
+</body>
+</html>

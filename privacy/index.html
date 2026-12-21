@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Telesia</title>
+<meta name="description" content="What Telesia keeps on your phone, what it sends and to whom, and the Android permissions it uses.">
+<meta name="theme-color" content="#C4E6FC">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32">
+<link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/logo.svg" alt="" width="38" height="38"><span class="wordmark">Telesia</span></a>
+    <nav aria-label="Main">
+      <a href="/docs/">Docs</a>
+      <a href="/privacy/" aria-current="page" class="hide-s">Privacy</a>
+      <a class="btn small" href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.165.apk">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap">
+    <nav class="toc" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#short">The short version</a></li>
+        <li><a href="#phone">What stays on your phone</a></li>
+        <li><a href="#sent">What leaves your phone</a></li>
+        <li><a href="#permissions">Android permissions</a></li>
+        <li><a href="#site">This website</a></li>
+        <li><a href="#control">Deleting your data</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <h1>Privacy policy</h1>
+      <p class="updated">Last updated December 21, 2026</p>
+      <p class="intro">Telesia is an Android app that runs an AI agent on your phone with an AI key you bring. This page explains what it keeps, what it sends and why.</p>
+
+      <section id="short">
+        <h2>The short version</h2>
+        <ul>
+          <li>Telesia has no accounts and no servers of its own. We don't receive your chats, files, keys or anything else you do in the app.</li>
+          <li>There are no ads, no analytics and no crash reporting in the app.</li>
+          <li>When you send a message, it goes from your phone straight to the AI provider you chose. That provider's privacy policy applies to what it receives.</li>
+          <li>The agent also reaches the websites, apps and services you ask it to use, and only those.</li>
+        </ul>
+      </section>
+
+      <section id="phone">
+        <h2>What stays on your phone</h2>
+        <ul>
+          <li><strong>Chats, files and the workspace.</strong> Stored in the app's private storage on your phone.</li>
+          <li><strong>API keys, tokens and website logins.</strong> Stored encrypted with Android's secure storage. A key is only sent to the service it belongs to.</li>
+          <li><strong>Memory and settings.</strong> The notes Telesia keeps about you, your personality settings, routines and triggers.</li>
+          <li><strong>Undo records.</strong> Copies of files from before a change, so Undo can put them back.</li>
+        </ul>
+        <p>Telesia turns off Android's automatic app backup, so none of this goes to a cloud backup. Nothing is synced between devices.</p>
+      </section>
+
+      <section id="sent">
+        <h2>What leaves your phone</h2>
+        <p>Telesia only sends data when it needs to do something you asked for, or something you set up, like a routine.</p>
+        <h3>Your AI provider</h3>
+        <p>Each message goes to the provider you picked in <span class="ui">Settings</span>, <span class="ui">Models</span> (for example OpenAI, OpenRouter or DeepSeek), together with what the model needs to answer: earlier messages in the chat, your personality settings and memory notes, results of the agent's steps, and any files or photos you attach or ask it to read. If you point Telesia at your own server, it goes there instead.</p>
+        <h3>Tools you use</h3>
+        <ul>
+          <li><strong>Web search and pages.</strong> When the agent searches, your search words go to a search engine such as DuckDuckGo. Pages it opens are loaded like in any browser.</li>
+          <li><strong>Apps and tool servers.</strong> Services you connect in <span class="ui">Apps</span>, such as email, Telegram or an MCP tool server, receive what the agent sends to them.</li>
+          <li><strong>Python.</strong> The first time the agent runs Python, the Python runtime is downloaded from a public code delivery network (jsDelivr). Your code and files don't leave the phone for this.</li>
+          <li><strong>Voice.</strong> Typing by voice uses your phone's speech recognition service. "Hello Telesia" downloads a voice pack once and then listens on the phone. Live voice calls go to Google with your own Gemini key.</li>
+        </ul>
+        <h3>Updates</h3>
+        <p>Telesia checks for new versions by reading a small file from GitHub, and downloads updates from GitHub when you install one. GitHub sees your IP address for those requests, as it would for any download.</p>
+      </section>
+
+      <section id="permissions">
+        <h2>Android permissions</h2>
+        <p>Most of these are only asked for when you first use the feature that needs them. You can turn any of them off in Android's settings.</p>
+        <dl class="perm">
+          <div><dt>Internet</dt><dd>To reach your AI provider and the tools you use.</dd></div>
+          <div><dt>Microphone</dt><dd>Speaking instead of typing, Hello Telesia and live voice calls.</dd></div>
+          <div><dt>Files and storage</dt><dd>Reading and saving files you point Telesia to, outside its own folder.</dd></div>
+          <div><dt>Contacts, calendar, SMS</dt><dd>Only when you ask about them, for example "what's on my calendar tomorrow". Telesia can add calendar events; it doesn't send texts.</dd></div>
+          <div><dt>Notification access</dt><dd>Triggers that run when a notification you chose arrives.</dd></div>
+          <div><dt>Accessibility</dt><dd>Reading the screen when you ask for help with it, and acting in other apps when you ask it to.</dd></div>
+          <div><dt>Display over other apps</dt><dd>The phone assistant and the small bubble that shows a job in progress.</dd></div>
+          <div><dt>Notifications</dt><dd>Telling you when a job finishes or needs you.</dd></div>
+          <div><dt>Alarms, start at boot, run in background</dt><dd>Routines that run on time, and long jobs that keep going with the screen off.</dd></div>
+          <div><dt>Modify system settings</dt><dd>Changing settings like brightness when you ask, with Undo.</dd></div>
+          <div><dt>Install apps</dt><dd>Installing Telesia's own updates.</dd></div>
+        </dl>
+        <p>Phone control uses Android's Wireless debugging, which you pair yourself. The connection stays on your phone.</p>
+      </section>
+
+      <section id="site">
+        <h2>This website</h2>
+        <p>This site has no cookies, analytics or trackers. It's hosted on Cloudflare, and the app download is served from Cloudflare's storage. Like any web host, Cloudflare processes basic request data such as your IP address to deliver and protect the site.</p>
+      </section>
+
+      <section id="control">
+        <h2>Deleting your data</h2>
+        <p>Because your data lives on your phone, you're in control of it:</p>
+        <ul>
+          <li><span class="ui">Settings</span>, <span class="ui">Memory</span>, <span class="ui">Forget everything</span> clears what Telesia remembers about you.</li>
+          <li><span class="ui">Settings</span>, <span class="ui">Privacy and data</span>, <span class="ui">Delete all chats</span> removes your chats.</li>
+          <li>Uninstalling Telesia removes all of its data from the phone.</li>
+        </ul>
+        <p>For data already sent to an AI provider or another service, ask that service. We can't reach it.</p>
+      </section>
+
+      <section id="changes">
+        <h2>Changes to this policy</h2>
+        <p>If Telesia starts handling data differently, we'll update this page and the date at the top before the change ships.</p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/logo.svg" alt="" width="38" height="38"><span class="wordmark">Telesia</span></a>
+    <nav aria-label="Footer">
+      <a href="/docs/">Docs</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.165.apk">Download</a>
+    </nav>
+    <small>© 2026 Telesia</small>
+  </div>
+</footer>
+</body>
+</html>

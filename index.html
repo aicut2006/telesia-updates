@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telesia: an AI agent that lives on your phone</title>
+<meta name="description" content="Telesia is an AI agent for Android. Bring your own AI key. It plans, writes files, runs code and works your phone, and it asks before it changes things.">
+<meta name="theme-color" content="#C4E6FC">
+<meta property="og:title" content="Telesia: an AI agent that lives on your phone">
+<meta property="og:description" content="Bring your own AI key. Telesia plans, writes files, runs code and works your phone.">
+<meta property="og:image" content="/img/og.png">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32">
+<link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/Fredoka-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Nunito-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/logo.svg" alt="" width="38" height="38"><span class="wordmark">Telesia</span></a>
+    <nav aria-label="Main">
+      <a href="/docs/">Docs</a>
+      <a href="/privacy/" class="hide-s">Privacy</a>
+      <a class="btn small" href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.165.apk">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>An AI agent that lives on your phone</h1>
+        <p class="lede">Telesia plans, writes files, runs code and works your phone for you. You bring the AI key, and it asks before it changes anything.</p>
+        <div class="get">
+          <a class="btn" href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.165.apk" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10.5 5 5 5-5"/><path d="M5 20h14"/></svg>
+            Download for Android
+          </a>
+          <p class="fine"><b>Version 1.13.165</b>, 49 MB. For Android 7 or newer on a 64-bit phone.</p>
+        </div>
+      </div>
+
+      <div class="stage">
+        <div class="phone">
+          <img src="/img/chat-light.webp" width="390" height="860" alt="A Telesia chat. Asked for a budget tracker page, Telesia built it, then listed the two files it changed with an Undo button.">
+        </div>
+        <svg class="star" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5l7.6 16.4 17.9 2-13.3 12.2 3.7 17.7L32 44.4 16.1 53.3l3.7-17.7L6.5 23.4l17.9-2z" fill="#FFD233" stroke="#221B44" stroke-width="4" stroke-linejoin="round"/><path d="M27 18l3-6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+        <svg class="star star-2" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5l7.6 16.4 17.9 2-13.3 12.2 3.7 17.7L32 44.4 16.1 53.3l3.7-17.7L6.5 23.4l17.9-2z" fill="#8A5CFF" stroke="#221B44" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="live" aria-hidden="true">
+          <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="3"/><path d="M9 4.5V3h6v1.5"/><path d="m8.5 10 1.3 1.3L12 9"/><path d="M14 10.3h2"/><path d="m8.5 15.5 1.3 1.3L12 14.5"/><path d="M14 15.8h2"/></svg></span>
+          <span class="say">Working out a plan</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="what">
+    <div class="wrap">
+      <h2 class="lead-in">It does the job, then shows you what it did</h2>
+
+      <div class="row">
+        <img class="shot" src="/img/chat-dark.webp" width="390" height="860" loading="lazy" alt="The same finished task in dark mode: a card lists the changed files with an Undo button.">
+        <div>
+          <h3>Real work, in its own folder</h3>
+          <p>Telesia reads and writes files in its workspace, runs shell commands and Python, builds small web pages and checks them. When it's done you see <strong>every file it changed</strong>, how many steps it took and roughly what it cost. One tap on Undo puts the files back.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <img class="shot" src="/img/mode-light.webp" width="390" height="860" loading="lazy" alt="The Mode sheet with four choices: Ask before changes, Accept file edits, Plan first and Autopilot.">
+        <div>
+          <h3>You decide how far it goes</h3>
+          <p>Pick a mode for each chat and change it any time.</p>
+          <ul class="modes">
+            <li style="--c: var(--grape)"><span><b>Ask before changes.</b> Looking around is free; anything that changes something asks first.</span></li>
+            <li style="--c: var(--sky)"><span><b>Accept file edits.</b> File edits go ahead, everything else still asks.</span></li>
+            <li style="--c: var(--orange)"><span><b>Plan first.</b> It looks, writes a plan, and waits for your OK.</span></li>
+            <li style="--c: var(--grass)"><span><b>Autopilot.</b> It keeps going, but still asks before deleting folders, removing apps or spending money.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row">
+        <img class="shot" src="/img/settings-light.webp" width="390" height="860" loading="lazy" alt="Telesia Settings: Personality, Memory, Skills, Apps, Models and Permissions.">
+        <div>
+          <h3>Your key, your model</h3>
+          <p>Add a key from OpenAI, OpenRouter, DeepSeek, Groq, Mistral, xAI and others, or point Telesia at any OpenAI-compatible server, including one on your own network. Telesia talks to that provider directly.</p>
+          <p>It remembers what you tell it to, learns skills, connects to apps and tool servers, and keeps a running total of <strong>what this month cost</strong>, with a limit if you want one.</p>
+        </div>
+      </div>
+
+      <div class="phone-things">
+        <div>
+          <h3>Made for a phone</h3>
+          <p>Telesia isn't a desktop tool squeezed onto a small screen. These work from your pocket. The ones that need a phone permission ask for it the first time you use them.</p>
+        </div>
+        <ul class="things">
+          <li style="--c: var(--sun)"><span class="glyph" style="color: var(--ink)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M10.5 18h3"/></svg></span><div><b>Phone assistant</b><span>Long press Home or power to call it up over any app.</span></div></li>
+          <li style="--c: var(--sky)"><span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5C5.5 5 8.5 5 12 7c3.5-2 6.5-2 9-.5V19c-2.5-1.5-5.5-1.5-9 .5-3.5-2-6.5-2-9-.5z"/><path d="M12 7v12.5"/></svg></span><div><b>Help with the screen</b><span>Ask about what you're looking at, and it reads the screen with you.</span></div></li>
+          <li style="--c: var(--grape)"><span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6.5 2 6.5H4S6 14 6 9z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg></span><div><b>Routines and triggers</b><span>Jobs on a schedule, or when a notification you pick arrives.</span></div></li>
+          <li style="--c: var(--grass)"><span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="3.5"/><path d="m7.5 10 2.5 2.2-2.5 2.3"/><path d="M12.5 15h4"/></svg></span><div><b>Phone control</b><span>Let it fix settings on this phone, with Undo for what it changed.</span></div></li>
+          <li style="--c: var(--orange)"><span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/><path d="M9 18h6M10 21h4"/></svg></span><div><b>Hello Telesia</b><span>Wake it with your voice. The listening happens on the phone.</span></div></li>
+          <li style="--c: var(--tomato)"><span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg></span><div><b>A browser it can drive</b><span>It opens pages, searches and fills in forms for you.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="night">
+    <div class="wrap">
+      <div>
+        <h2>Nothing sits in between</h2>
+        <p class="sub">Telesia has no account, no server of its own and no tracking. What you send goes from your phone to the AI provider you chose, and to the apps and sites you ask it to use.</p>
+        <a class="more" href="/privacy/">Read the privacy policy</a>
+      </div>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div><b>No sign-up</b><span>Open the app, add a key, start talking.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div><b>Keys stay on the phone</b><span>They're stored encrypted and only sent to the provider they belong to.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div><b>Chats and files stay local</b><span>Nothing is synced to a cloud, and Android backups leave them out.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div><b>No middleman on your AI bill</b><span>Your provider bills you directly for what you use.</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="install" id="install">
+    <div class="wrap">
+      <div>
+        <h2>Up and running in a few minutes</h2>
+        <p class="fine" style="margin-top:18px; font-size:1.05rem; max-width:40ch">Telesia isn't on the Play Store yet, so you install it from this page. After that it updates itself from inside the app.</p>
+        <div class="get"><a class="btn sky" href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.165.apk" download>Download the APK</a></div>
+      </div>
+      <ol class="steps">
+        <li><div><b>Download the APK</b><span>Tap the button and let the file finish downloading.</span></div></li>
+        <li><div><b>Open it and allow the install</b><span>Android asks once to allow installs from your browser or Files app. Allow it, then tap Install.</span></div></li>
+        <li><div><b>Add your AI key</b><span>Open Settings, then Models, pick your provider and paste your key. <a href="/docs/#key">Where to get one</a>.</span></div></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/logo.svg" alt="" width="38" height="38"><span class="wordmark">Telesia</span></a>
+    <nav aria-label="Footer">
+      <a href="/docs/">Docs</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.165.apk">Download</a>
+    </nav>
+    <small>© 2026 Telesia</small>
+  </div>
+</footer>
+
+<script src="/site.js" defer></script>
+</body>
+</html>
