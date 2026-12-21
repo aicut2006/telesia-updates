@@ -1,0 +1,9 @@
+{
+  "version_code": 232,
+  "version_name": "1.13.162",
+  "notes": "A much stronger agent: it handles tool mistakes, works with small models, and hears your follow-ups mid-task.\nRewind any chat to an earlier message, and undo still works after a restart.\nBig jobs show a short plan first. Add house rules the agent always follows.\nUp to 7 helpers can work at once (Settings > Permissions).\nNew: Phone control (Settings > Advanced). Pair once with Wireless debugging and the agent can fix things on your phone.\nSounds and videos play right in the chat, and screens scroll more smoothly.",
+  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.162-232-arm64.apk",
+  "sha256": "5c8a5e652b58c556d16f254e3a575ba110e29d49a018befa4377cab6f3e6bae6",
+  "size_bytes": 49477910,
+  "required_at": null
+}
