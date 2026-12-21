@@ -1,9 +1,9 @@
 {
-  "version_code": 234,
-  "version_name": "1.13.164",
-  "notes": "Tasks keep running when you leave Telesia, with a 'Telesia is working' notification.\nChats are calm: one progress line and short work notes while Telesia works. Turn on Settings > Advanced > Show tool calls to see every step.\nA cleaner message box: add, mic and send. Mode, thinking and phone control are in the small line above it.\nSimple tasks finish faster, and Telesia learns from your corrections.\nSmoother keyboard and screens, and the T logo is back.",
-  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.164-234-arm64.apk",
-  "sha256": "5698f3606097554b95ab6ae8392c0c98cbe43f2dcb062a663cb5f8ee2592444f",
-  "size_bytes": 49445554,
+  "version_code": 235,
+  "version_name": "1.13.165",
+  "notes": "The progress line says what Telesia is doing, with a symbol for each kind of work. A new toon T logo. Cleaner Settings.",
+  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.165-235-arm64.apk",
+  "sha256": "32a3f370776af70d660517ee0d8ac3252193f5197f8db0386b08074c6403f342",
+  "size_bytes": 49466829,
   "required_at": null
 }
