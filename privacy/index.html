@@ -19,7 +19,7 @@
     <nav aria-label="Main">
       <a href="/docs/">Docs</a>
       <a href="/privacy/" aria-current="page" class="hide-s">Privacy</a>
-      <a class="btn small" href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.166.apk">Download</a>
+      <a class="btn small" href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.167.apk">Download</a>
     </nav>
   </div>
 </header>
@@ -41,14 +41,15 @@
 
     <article class="prose">
       <h1>Privacy policy</h1>
-      <p class="updated">Last updated December 21, 2026</p>
+      <p class="updated">Last updated December 22, 2026</p>
       <p class="intro">Telesia is an Android app that runs an AI agent on your phone with an AI key you bring. This page explains what it keeps, what it sends and why.</p>
 
       <section id="short">
         <h2>The short version</h2>
         <ul>
-          <li>Telesia has no accounts and no servers of its own. We don't receive your chats, files, keys or anything else you do in the app.</li>
-          <li>There are no ads, no analytics and no crash reporting in the app.</li>
+          <li>Telesia has no accounts. We don't receive your chats, files, keys or anything else you do in the app.</li>
+          <li>There are no ads and no crash reporting. The only thing Telesia itself receives is an anonymous daily user count, which you can turn off (see <a href="#count">User count</a>).</li>
+          <li>Models you download to run on your phone answer on the phone itself: those chats don't leave it.</li>
           <li>When you send a message, it goes from your phone straight to the AI provider you chose. That provider's privacy policy applies to what it receives.</li>
           <li>The agent also reaches the websites, apps and services you ask it to use, and only those.</li>
         </ul>
@@ -70,6 +71,10 @@
         <p>Telesia only sends data when it needs to do something you asked for, or something you set up, like a routine.</p>
         <h3>Your AI provider</h3>
         <p>Each message goes to the provider you picked in <span class="ui">Settings</span>, <span class="ui">Models</span> (for example OpenAI, OpenRouter or DeepSeek), together with what the model needs to answer: earlier messages in the chat, your personality settings and memory notes, results of the agent's steps, and any files or photos you attach or ask it to read. If you point Telesia at your own server, it goes there instead.</p>
+        <h3>Models on your phone</h3>
+        <p>When you use a model from <span class="ui">Settings</span>, <span class="ui">Models</span>, <span class="ui">On this phone</span>, your messages stay on the phone. The model file is downloaded from Hugging Face, which sees your IP address and which file you got, as for any download. Telesia also reads a small list of available models from GitHub once a day.</p>
+        <h3 id="count">User count</h3>
+        <p>To know how many people use Telesia, the app sends one short message a day to Telesia's counter (run on Cloudflare) with three things: a random number made on your phone, the app version and the date. The random number isn't linked to your name, account, phone or anything else, and the counter stores only those three values: not your IP address or any device details. You can turn it off in <span class="ui">Settings</span>, <span class="ui">Privacy and data</span>, <span class="ui">Count me as a user</span>; turning it off also deletes the random number from your phone.</p>
         <h3>Tools you use</h3>
         <ul>
           <li><strong>Web search and pages.</strong> When the agent searches, your search words go to a search engine such as DuckDuckGo. Pages it opens are loaded like in any browser.</li>
@@ -111,6 +116,8 @@
         <ul>
           <li><span class="ui">Settings</span>, <span class="ui">Memory</span>, <span class="ui">Forget everything</span> clears what Telesia remembers about you.</li>
           <li><span class="ui">Settings</span>, <span class="ui">Privacy and data</span>, <span class="ui">Delete all chats</span> removes your chats.</li>
+          <li><span class="ui">Settings</span>, <span class="ui">Privacy and data</span>, <span class="ui">Count me as a user</span> stops the daily count. Past daily counts can't be linked to you, so there is nothing about you to delete.</li>
+          <li><span class="ui">Settings</span>, <span class="ui">Models</span>, <span class="ui">On this phone</span> lets you delete downloaded models.</li>
           <li>Uninstalling Telesia removes all of its data from the phone.</li>
         </ul>
         <p>For data already sent to an AI provider or another service, ask that service. We can't reach it.</p>
@@ -130,7 +137,7 @@
     <nav aria-label="Footer">
       <a href="/docs/">Docs</a>
       <a href="/privacy/">Privacy</a>
-      <a href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.166.apk">Download</a>
+      <a href="https://pub-e762761e40f04aa08bea27474a160308.r2.dev/telesia-1.13.167.apk">Download</a>
     </nav>
     <small>© 2026 Telesia</small>
   </div>
