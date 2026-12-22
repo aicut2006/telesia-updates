@@ -1,9 +1,9 @@
 {
-  "version_code": 235,
-  "version_name": "1.13.165",
-  "notes": "The progress line says what Telesia is doing, with a symbol for each kind of work. A new toon T logo. Cleaner Settings.",
-  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.165-235-arm64.apk",
-  "sha256": "32a3f370776af70d660517ee0d8ac3252193f5197f8db0386b08074c6403f342",
-  "size_bytes": 49466829,
+  "version_code": 236,
+  "version_name": "1.13.166",
+  "notes": "Calls work with your Gemini key and share the chat's memory. Faster answers. Long chats keep more of what was said.",
+  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.166-236-arm64.apk",
+  "sha256": "c8fae41dfd021cc3d30baf97a96b106feddc363b1e3d6661c4b89a913addb233",
+  "size_bytes": 49481089,
   "required_at": null
 }
