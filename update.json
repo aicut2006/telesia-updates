@@ -1,9 +1,9 @@
 {
-  "version_code": 237,
-  "version_name": "1.13.167",
-  "notes": "Run AI models on your phone, offline and free: Settings > Models > On this phone. Plus a privacy switch for the anonymous user count.",
-  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.167-237-arm64.apk",
-  "sha256": "878a599459143d3d8bc676e840916967aac00b79fe0d2fb4a72b436a2fe907a4",
-  "size_bytes": 64198945,
+  "version_code": 238,
+  "version_name": "1.13.168",
+  "notes": "Make and edit videos by code, with 3D animation. Better web pages that follow your taste. Connect GitHub in one tap. A calmer chat: one work note at a time, and code and changed files fold away. New sky blue logo.",
+  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.168-238-arm64.apk",
+  "sha256": "5ebd0267044df5fca260a7eda803a3a927b5eb05e2a6f0fe9421f2db4d47b3a2",
+  "size_bytes": 64731184,
   "required_at": null
 }
