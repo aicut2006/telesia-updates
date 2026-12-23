@@ -1,9 +1,9 @@
 {
-  "version_code": 238,
-  "version_name": "1.13.168",
-  "notes": "Make and edit videos by code, with 3D animation. Better web pages that follow your taste. Connect GitHub in one tap. A calmer chat: one work note at a time, and code and changed files fold away. New sky blue logo.",
-  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.168-238-arm64.apk",
-  "sha256": "5ebd0267044df5fca260a7eda803a3a927b5eb05e2a6f0fe9421f2db4d47b3a2",
-  "size_bytes": 64731184,
+  "version_code": 239,
+  "version_name": "1.13.169",
+  "notes": "A setup guide for new installs. Simpler menus and settings: two modes, one Your AI page, Advanced for the rest. A free Gemini key now runs chats. Five fast new models for your phone. Free limits handled: it waits a moment, or switches to your other AI or your phone model. Steadier while you message it during work, plus many speed and crash fixes.",
+  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.169-239-arm64.apk",
+  "sha256": "d7059acdbbadaccdbd4754cc493699fab57c8dcb2faf43c95535c4bb0539c333",
+  "size_bytes": 64873212,
   "required_at": null
 }
