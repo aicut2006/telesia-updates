@@ -1,9 +1,9 @@
 {
-  "version_code": 241,
-  "version_name": "1.13.171",
-  "notes": "Pair and fix another phone over its Wireless debugging (Settings > Advanced > Phone control > Another phone). Instant phone commands: \"open WhatsApp\", \"go home\" or \"take a screenshot\" happen right away. Steadier taps that find the button again if the screen moved, and no stuck loops.",
-  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.171-241-arm64.apk",
-  "sha256": "0f49283ea4102f6ebf7da400cfe494f036146e7f23162dbb11673e732b3df832",
-  "size_bytes": 64938836,
+  "version_code": 242,
+  "version_name": "1.13.172",
+  "notes": "New: Telesia Dive. Turn it on in the side menu, then tap the floating mic and speak: Telesia works your phone while you talk, and simple commands like \"open YouTube\" happen instantly. It can draw shapes in drawing apps too.",
+  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.172-242-arm64.apk",
+  "sha256": "0d3f9ebda50edda2f2aebf57e3205a9a62c3dc1d9ea1d53912184647fc4e10cb",
+  "size_bytes": 64964340,
   "required_at": null
 }
