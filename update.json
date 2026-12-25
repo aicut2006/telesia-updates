@@ -1,9 +1,9 @@
 {
-  "version_code": 240,
-  "version_name": "1.13.170",
-  "notes": "Faster phone use: it does several taps at once and finds buttons by their words. Faster browsing that keeps going across pages and stops at payment pages. In calls, the voice hands website and longer phone jobs to the agent, passes your changes or stop at once, and tells you how it is going.",
-  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.170-240-arm64.apk",
-  "sha256": "2e85488e12a8a28fd4e02034d42db863b47d6923e654e3de3d7d01988773cdcc",
-  "size_bytes": 64902736,
+  "version_code": 241,
+  "version_name": "1.13.171",
+  "notes": "Pair and fix another phone over its Wireless debugging (Settings > Advanced > Phone control > Another phone). Instant phone commands: \"open WhatsApp\", \"go home\" or \"take a screenshot\" happen right away. Steadier taps that find the button again if the screen moved, and no stuck loops.",
+  "file_url": "https://raw.githubusercontent.com/aicut2006/telesia-updates/main/apks/telesia-1.13.171-241-arm64.apk",
+  "sha256": "0f49283ea4102f6ebf7da400cfe494f036146e7f23162dbb11673e732b3df832",
+  "size_bytes": 64938836,
   "required_at": null
 }
